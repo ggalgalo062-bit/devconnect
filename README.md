@@ -1,2 +1,33 @@
-# devconnect
-A full-stack developer community web application built with Django REST Framework and React, featuring CRUD operations, REST API integration, and reusable frontend components.
+
+# DevConnect
+
+A full-stack developer community application.
+
+## Technologies
+- Django
+- Django REST Framework
+- React
+- Vite
+- JavaScript
+- CSS
+
+## Features
+- View community posts
+- Create posts
+- Edit posts
+- Delete posts
+- API integration
+
+## Installation
+Backend and frontend setup instructions.
+
+## API
+Endpoints and documentation.
+
+## Screenshots
+Application screenshots.
+
+## Future Improvements
+Authentication, comments, likes, profiles,
+testing and deployment.
+        
